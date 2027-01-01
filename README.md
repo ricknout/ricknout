@@ -7,6 +7,6 @@ I founded [Thrif](https://www.thrif.store), and I've worked at Google, GoDaddy a
 **Apps**
 
 - [Lens Launcher](https://github.com/ricknout/lens-launcher): an experimental Android launcher that shows every app on one grid, with a fisheye lens to zoom, pan and launch. [Get it on Google Play](https://play.google.com/store/apps/details?id=nickrout.lenslauncher)
-- [Rugby Ranker](https://github.com/ricknout/rugby-ranker): World Rugby rankings, with predictions, live scores, fixtures and results. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.ricknout.rugbyranker)
+- [Rugby Ranker](https://github.com/ricknout/rugby-ranker): World Rugby rankings, with predictions, live scores, fixtures, results and news. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.ricknout.rugbyranker)
 
 **Say hi** at [ricknout.dev](https://ricknout.dev), by [email](mailto:nick@thrif.store), on [LinkedIn](https://linkedin.com/in/ricknout) or on [X](https://x.com/ricknout).
