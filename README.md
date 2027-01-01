@@ -2,7 +2,7 @@
 
 I'm Nick Rout, a **Founder & Digital Product Builder** based in Cape Town, South Africa 🇿🇦
 
-I founded [Thrif](https://www.thrif.store), and I've worked at Google and GoDaddy.
+I founded [Thrif](https://www.thrif.store), and I've worked at Google, GoDaddy and Luno.
 
 **Apps**
 
